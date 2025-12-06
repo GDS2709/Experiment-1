@@ -1,0 +1,85 @@
+/* Global Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f2f5f9;
+    color: #941d1d;
+    line-height: 1.6;
+    padding: 15px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    background-color: darkkhaki;
+}
+
+.name {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #3232cf;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Layout Section */
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    background: rgb(43, 196, 99);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* About Section */
+.about h2 {
+    font-size: 2rem;
+    color: #2b5239;
+    margin-bottom: 10px;
+}
+
+.about p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Social Links */
+.social-links {
+    list-style: none;
+}
+
+.social-links li {
+    margin: 10px 0;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #2b2b52;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #ff4d4d;
+    padding-left: 5px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #5a14bc;
+    background-color: aqua;
+}
+
