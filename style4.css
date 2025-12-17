@@ -1,0 +1,52 @@
+.body {
+    font-family:font-main;
+    background-color: peachpuff;
+    color: lightcoral
+     
+
+}
+
+
+.header {
+    background-color: rgb(137, 42, 187);
+    color: beige;
+    h1 {
+        margin: 0;
+    }
+
+    button {
+        padding: 0.5rem 1rem;
+        background-color: black;
+        color: chartreuse;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}
+
+
+.container {
+    padding: spacing-base * 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+
+    .card {
+
+        background-color: aliceblue;
+        border: 1px solid rgba(0,0,0,0.1);
+
+        h2 {
+            color: black;
+        }
+
+        p, li {
+            line-height: 1.6;
+        }
+    }
+}
